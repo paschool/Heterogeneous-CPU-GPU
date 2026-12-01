@@ -1,0 +1,26 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "cpu-mingw",
+      "displayName": "CPU + OpenMP Fallback (MinGW Ninja)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/cpu-mingw",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "POISSON_CUDA_MODE": "OFF"
+      }
+    },
+    {
+      "name": "cuda-release",
+      "displayName": "Heterogeneous CPU+GPU (CUDA Enabled)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/cuda-release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "POISSON_CUDA_MODE": "ON",
+        "CMAKE_CUDA_ARCHITECTURES": "75;80;86;89"
+      }
+    }
+  ]
+}

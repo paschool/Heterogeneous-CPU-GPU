@@ -1,0 +1,14 @@
+build/
+out/
+*.exe
+*.o
+*.obj
+*.dll
+*.lib
+*.a
+*.so
+*.vtk
+*.vtu
+*.csv
+.vscode/
+CMakeUserPresets.json
